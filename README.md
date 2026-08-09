@@ -38,21 +38,21 @@ feed for any location you add.
 
 ## 3. Tech Stack
 
-**Backend:** FastAPI · SQLAlchemy · Pydantic v2 · APScheduler · WebSockets · httpx
-**Frontend:** React 18 · Vite · Tailwind CSS · Recharts · React-Leaflet · Axios
-**AI/Agents:** Custom multi-agent pipeline (perceive → reason → act) · Groq / Gemini / deterministic rule-based fallback
-**Data sources:** Open-Meteo, NASA EONET, USGS Earthquake Feed, OpenWeatherMap & AQICN 
-**Database:** SQLite (dev) → PostgreSQL (prod-ready via same SQLAlchemy models)
+| Layer          | Technology                                                        |
+|----------------|-----------------------------------------------------------------  |
+| Frontend       | React 18, Vite, Tailwind CSS, Recharts, React-Leaflet, Axios      |
+| Backend        | FastAPI, SQLAlchemy, Pydantic v2, APScheduler, WebSockets, httpx  |
+| Database       | SQLite (dev)  → PostgreSQL |
 
-## 4. How to Run the Project
+## 4. Step-by Step SetUp
 
 ```bash
-# Backend
+Step 1: # Backend
 cd backend && python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
 
-# Frontend (new terminal)
+Step 2: # Frontend (new terminal)
 cd frontend && npm install && npm run dev
 ```
 

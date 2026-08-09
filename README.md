@@ -1,8 +1,8 @@
 # 🛰️ EcoSentinel — Environmental Risk Monitoring Agent System
 
-**An agentic AI/ML full-stack application that continuously monitors air
+An agentic AI/ML full-stack application that continuously monitors air
 quality, weather extremes, wildfires/storms, and seismic activity for any
-location on Earth and pushes real-time risk alerts to a live dashboard.**
+location on Earth and pushes real-time risk alerts to a live dashboard.
 
 ## 1. What real-time problem does this solve?
 
@@ -36,7 +36,7 @@ through an **agentic pipeline**:
 The result is one dashboard, one risk number, one explanation, and one alert
 feed for any location you add.
 
-## Tech stack
+## 3. Tech Stack
 
 **Backend:** FastAPI · SQLAlchemy · Pydantic v2 · APScheduler · WebSockets · httpx
 **Frontend:** React 18 · Vite · Tailwind CSS · Recharts · React-Leaflet · Axios
@@ -44,14 +44,13 @@ feed for any location you add.
 **Data sources:** Open-Meteo, NASA EONET, USGS Earthquake Feed, OpenWeatherMap & AQICN 
 **Database:** SQLite (dev) → PostgreSQL (prod-ready via same SQLAlchemy models)
 
-## Quickstart
+## 4. How to Run the Project
 
 ```bash
 # Backend
 cd backend && python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
-uvicorn app.main:app --reload --port 8000
 
 # Frontend (new terminal)
 cd frontend && npm install && npm run dev
